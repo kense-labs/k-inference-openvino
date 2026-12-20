@@ -1,0 +1,8 @@
+{
+  "scope": "CPU 推理后端融合算子执行器（MatMul + Bias + ReLU），校验输入/输出维度并返回 FLOP 统计。",
+  "domain": "输入维度、输出维度与权重长度匹配共 24 组状态，保证重复执行零漂移。",
+  "mutant": [
+    "    if in_dim < 1 || out_dim < 1 || in_dim > 8 || out_dim > 8 {",
+    "    if in_dim < 1 || out_dim < 1 || in_dim >= 8 || out_dim > 8 {"
+  ]
+}
