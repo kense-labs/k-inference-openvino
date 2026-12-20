@@ -1,4 +1,4 @@
-namespace core;
+namespace inference_openvino_core;
 
 import std;
 

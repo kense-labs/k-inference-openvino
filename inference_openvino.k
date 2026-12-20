@@ -1,7 +1,7 @@
 namespace inference_openvino;
 
 import std;
-import .internal.core;
+import .internal.inference_openvino_core;
 
 struct OvOutput {
     ok:      bool   = false,
@@ -28,7 +28,7 @@ fn execute(x: const f64[:], w: const f64[:], b: const f64[:], in_dim: i64, out_d
     for o in 0..out_dim {
         var acc = b[o];
         for i in 0..in_dim { acc += w[o * in_dim + i] * x[i]; }
-        out.y[o] = if use_relu { core::relu(acc) } else { acc };
+        out.y[o] = if use_relu { inference_openvino_core::relu(acc) } else { acc };
     }
     return out;
 }

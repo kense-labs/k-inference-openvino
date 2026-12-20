@@ -1,6 +1,6 @@
 package {
     name = "inference_openvino"
-    version = "0.1.0"
+    version = "0.1.1"
     license = "MIT"
     edition = "2026"
     description = "K1729 K 处理器推理后端 (科学计算与智能 / 模型推理)"
